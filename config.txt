@@ -1,2 +1,3 @@
 indoor_speed_main=0.6
 outdoor_speed=4.0
+sara_note=tested lidar
