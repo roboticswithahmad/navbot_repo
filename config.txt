@@ -1,5 +1,2 @@
-max_speed=0.6
-battery_alert=15
-lidar_timeout=5
-indoor_speed=0.5
-battery_low=15
+indoor_speed_main=0.6
+outdoor_speed=4.0
