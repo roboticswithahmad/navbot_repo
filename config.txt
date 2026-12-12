@@ -1,4 +1,3 @@
 max_speed=1.5
 battery_alert=15
 lidar_timeout=5
-# tuned for indoor tests
